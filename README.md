@@ -1,0 +1,2 @@
+# analisis_correlacional_-de_comportamiento_para_novaretail
+Análisis Correlacional de comportamiento para Novaretail
